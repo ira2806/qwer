@@ -3,255 +3,114 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Рецепты — Блины, Бисквит, Крем-чиз</title>
+  <title>грязнульки</title>
   <style>
-    /* Базовые настройки */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
+    * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
-      font-family: 'Segoe UI', 'Georgia', serif;
-      background: linear-gradient(135deg, #fdf6ec 0%, #f9e7d2 100%);
-      color: #3e2c1c;
+      font-family: 'Segoe UI', Georgia, serif;
+      background: #111;
+      color: #f2f2f2;
       line-height: 1.7;
     }
-
-    /* Шапка */
     header {
-      background: linear-gradient(135deg, #c97b3d, #a85f28);
-      color: #fff;
+      background: linear-gradient(135deg, #ff7a00, #cc5500);
+      color: #111;
       padding: 2.5rem 1rem;
       text-align: center;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      box-shadow: 0 6px 20px rgba(255,122,0,.35);
     }
+    header h1 { font-size: 2.2rem; margin-bottom: .4rem; font-weight: 800; }
+    header p { opacity: .9; font-weight: 600; }
 
-    header h1 {
-      font-size: 2.4rem;
-      letter-spacing: 1px;
-      margin-bottom: 0.4rem;
-    }
-
-    header p {
-      font-size: 1.1rem;
-      opacity: 0.95;
-    }
-
-    /* Навигация */
-    nav {
-      background: #fff;
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 1rem;
-      padding: 1rem;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: #a85f28;
-      font-weight: 600;
-      padding: 0.5rem 1.2rem;
-      border-radius: 30px;
-      transition: all 0.3s ease;
-    }
-
-    nav a:hover {
-      background: #c97b3d;
-      color: #fff;
-    }
-
-    /* Контейнер */
-    main {
+    .grid {
       max-width: 1100px;
       margin: 2.5rem auto;
       padding: 0 1.2rem;
-    }
-
-    /* Карточки рецептов */
-    .recipe {
-      background: #fff;
-      border-radius: 20px;
-      overflow: hidden;
-      box-shadow: 0 10px 30px rgba(168, 95, 40, 0.12);
-      margin-bottom: 2.5rem;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .recipe:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 16px 40px rgba(168, 95, 40, 0.22);
-    }
-
-    .recipe-header {
-      background: linear-gradient(135deg, #f3c9a0, #e8b07a);
-      padding: 1.2rem 2rem;
-    }
-
-    .recipe-header h2 {
-      font-size: 1.8rem;
-      color: #5a3a1e;
-    }
-
-    .recipe-body {
-      padding: 2rem;
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2rem;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.8rem;
     }
-
-    .recipe-section h3 {
-      font-size: 1.15rem;
-      color: #a85f28;
-      margin-bottom: 0.8rem;
-      padding-bottom: 0.4rem;
-      border-bottom: 2px dashed #f3c9a0;
+    .card {
+      background: #1c1c1c;
+      border: 1px solid #2e2e2e;
+      border-radius: 18px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+      display: block;
     }
-
-    .recipe-section ul,
-    .recipe-section ol {
-      padding-left: 1.4rem;
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: #ff7a00;
+      box-shadow: 0 12px 30px rgba(255,122,0,.25);
     }
-
-    .recipe-section li {
-      margin-bottom: 0.4rem;
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      filter: saturate(1.05);
     }
-
-    .recipe-section p {
-      margin-bottom: 0.6rem;
+    .card-body { padding: 1.2rem 1.3rem 1.5rem; }
+    .card-body h2 {
+      font-size: 1.25rem;
+      color: #ff9a3c;
+      margin-bottom: .3rem;
     }
+    .card-body p { font-size: .95rem; color: #bdbdbd; }
 
-    /* Подвал */
     footer {
       text-align: center;
       padding: 2rem 1rem;
-      background: #3e2c1c;
-      color: #f3d9bf;
-      font-size: 0.95rem;
-    }
-
-    /* Адаптивность */
-    max-width: 720px {
-      .recipe-body {
-        grid-template-columns: 1fr;
-      }
-      header h1 {
-        font-size: 1.8rem;
-      }
+      background: #000;
+      color: #ff9a3c;
+      font-size: .95rem;
+      border-top: 1px solid #2e2e2e;
     }
   </style>
 </head>
 <body>
 
-  <!-- ШАПКА -->
   <header>
-    <h1>🍯 Рецепты</h1>
-    <p>Блины · Бисквит · Крем-чиз — всё для идеального десерта</p>
+    <h1>Проститутки Староминской</h1>
+    <p>лучшие из лучших</p>
   </header>
 
-  <!-- НАВИГАЦИЯ -->
-  <nav>
-    <a href="#blini">Блины</a>
-    <a href="#biskvit">Бисквит</a>
-    <a href="#krem">Крем-чиз</a>
-  </nav>
+  <main class="grid">
+    <a class="card" href="kon1.html">
+      <img src="img/k1.jpg" alt="Кондитер 1">
+      <div class="card-body">
+        <h2>Имя</h2>
+        <p>Краткое описание</p>
+      </div>
+    </a>
 
-  <!-- ОСНОВНОЙ КОНТЕНТ -->
-  <main>
+    <a class="card" href="kon2.html">
+      <img src="img/k2.jpg" alt="Кондитер 2">
+      <div class="card-body">
+        <h2>Имя</h2>
+        <p>Краткое описание</p>
+      </div>
+    </a>
 
-    <!-- БЛИНЫ -->
-    <article class="recipe" id="blini">
-      <div class="recipe-header">
-        <h2>🥞 Блины</h2>
+    <a class="card" href="kon3.html">
+      <img src="img/k3.jpg" alt="Кондитер 3">
+      <div class="card-body">
+        <h2>Имя</h2>
+        <p>Краткое описание</p>
       </div>
-      <div class="recipe-body">
-        <div class="recipe-section">
-          <h3>Ингредиенты</h3>
-          <ul>
-            <li>Молоко — 500 мл</li>
-            <li>Яйца — 3 шт.</li>
-            <li>Мука — 200 г</li>
-            <li>Сахар — 30 г</li>
-            <li>Соль — щепотка</li>
-            <li>Масло — 10 мл</li>
-          </ul>
-        </div>
-        <div class="recipe-section">
-          <h3>Приготовление</h3>
-          <ol>
-            <li>смешать ингридиеты и добавить в смесь масло</li>
-            <li>разогреть сковороду смазанную маслом</li>
-<li>жарить на среднем огне</li>
-            <li>готовые блины ложить под крышку</li>
-          </ol>
-        </div>
-      </div>
-    </article>
-    <!-- БИСКВИТ -->
-    <article class="recipe" id="biskvit">
-      <div class="recipe-header">
-        <h2>🎂 Бисквит</h2>
-      </div>
-      <div class="recipe-body">
-        <div class="recipe-section">
-          <h3>Ингредиенты</h3>
-          <!-- ВПИШИ ИНГРЕДИЕНТЫ -->
-          <ul>
-            <li>Яйца — 3 шт.</li>
-            <li>Сахар — 80 г</li>
-            <li>Мука — 80 г</li>
-            <li>Щепотка соды</li>
-          </ul>
-        </div>
-        <div class="recipe-section">
-          <h3>Приготовление</h3>
-          <ol>
-            <li>Взбить яичные белки с сахаром до пиков</li>
-            <li>добавить к белкам желтки, взбить</li>
-            <li>Добавить соду и муку, перемешать до однородности лопаткой</li>
-            <li>выпекать до сухой субочистки при 180</li>
-          </ol>
-        </div>
-      </div>
-    </article>
+    </a>
 
-    <!-- КРЕМ-ЧИЗ -->
-    <article class="recipe" id="krem">
-      <div class="recipe-header">
-        <h2>🧈 Крем-чиз</h2>
+    <a class="card" href="kon4.html">
+      <img src="img/k4.jpg" alt="Кондитер 4">
+      <div class="card-body">
+        <h2>Имя</h2>
+        <p>Краткое описание</p>
       </div>
-      <div class="recipe-body">
-        <div class="recipe-section">
-          <h3>Ингредиенты</h3>
-          <ul>
-            <li>Сливочный сыр — 400 г</li>
-            <li>Сливки — 200 мл</li>
-            <li>Сахарная пудра — 140 г</li>
-          </ul>
-        </div>
-        <div class="recipe-section">
-          <h3>Приготовление</h3>
-          <ol>
-            <li>Смешать сыр с пудрой до растворения пудры</li>
-            <li>добавить сливки и взбить на маленьких оборотах</li>
-            <li>дать постоять крему в холодильнике</li>
-          </ol>
-        </div>
-      </div>
-    </article>
-
+    </a>
   </main>
 
-  <!-- ПОДВАЛ -->
-  <footer>
-    © 2026 рецепты Иры
-  </footer>
-
+  <footer>© 2026 проститутки Староминской</footer>
 </body>
 </html>
